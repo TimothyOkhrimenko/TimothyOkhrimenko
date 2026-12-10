@@ -2,7 +2,7 @@
 
 **Aspiring Cybersecurity Analyst** | IT Student at the University of North Florida
 
-I'm working toward a B.S. in Information Technology at UNF (GPA 3.6, graduating May 2027). I'm interested in malware analysis, digital forensics and blue team security.
+I'm working toward a B.S. in Information Technology at UNF (GPA 3.6, graduating May 2027). I'm interested in malware analysis, digital forensics, blue team security, and ethical hacking.
 
 📫 timothyokhrimenko@gmail.com
 
