@@ -57,6 +57,4 @@ Computer Security • Malware Analysis • Computer Forensics • Intrusion Dete
 
 ---
 
-## 📊 GitHub Stats
 
-![Timothy's GitHub stats](https://github-readme-stats.vercel.app/api?username=TimothyOkhrimenko&show_icons=true&theme=default)
